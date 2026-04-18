@@ -1,0 +1,39 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f7fb;
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+
+.card {
+    max-width: 720px;
+    margin: 40px auto;
+    padding: 24px;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 14px 30px rgba(0, 0, 0, 0.08);
+}
+
+.profile h2 {
+    margin-bottom: 0.2em;
+}
+
+.role {
+    color: #5a5f8a;
+    font-weight: 600;
+}
+
+.bio {
+    margin-top: 1em;
+    line-height: 1.6;
+}
+
+ul {
+    list-style: disc inside;
+    padding-left: 0;
+}
+
+li {
+    margin-bottom: 0.35em;
+}

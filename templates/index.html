@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Perfil de Developer</title>
+    <link rel="stylesheet" href="/static/css/style.css" />
+</head>
+<body>
+    <main class="card">
+        <h1>Perfil del Developer</h1>
+        <section class="profile">
+            <h2>{{ developer.name }}</h2>
+            <p class="role">{{ developer.role }}</p>
+            <p><strong>Empresa:</strong> {{ developer.company }}</p>
+            <p><strong>Ubicación:</strong> {{ developer.location }}</p>
+            <p class="bio">{{ developer.bio }}</p>
+            <h3>Habilidades</h3>
+            <ul>
+                {% for skill in developer.skills %}
+                    <li>{{ skill }}</li>
+                {% endfor %}
+            </ul>
+        </section>
+    </main>
+</body>
+</html>
